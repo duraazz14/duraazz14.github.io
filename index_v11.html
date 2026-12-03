@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Suman Dura - Data Center Technician, System Administrator and Network/Hardware specialist in Buffalo, NY. Cisco CCNA, CompTIA A+, VMware, Sophos, Microsoft SC-200."/>
+<title>Suman Dura | Data Center Technician &amp; Systems Administrator</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+:root,[data-theme=noc]{--nav:#07090dcc;--onacc:#04130b;--code:#0a0f14;--glow:#2dff9a14;--overlay:#000c;--bgfx:radial-gradient(circle at 80% -10%,#0d2a3a 0,transparent 40%);--bg:#07090d;--panel:#0f141b;--line:#1e2833;--txt:#e6edf3;--mute:#8b98a7;--acc:#2dff9a;--acc2:#3b82f6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bgfx),var(--bg);color:var(--txt);font-family:Inter,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:var(--nav);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .logo{font:800 18px Manrope} nav .logo b{color:var(--acc)}
+nav .links{display:flex;gap:28px;font:600 12px 'JetBrains Mono';text-transform:uppercase;letter-spacing:.1em;color:var(--mute)}
+nav .links a:hover{color:var(--acc)}
+.btn{background:var(--acc);color:var(--onacc);padding:10px 22px;border-radius:8px;font:700 13px Manrope;display:inline-block}
+.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+section{padding:70px 6vw;max-width:1500px;margin:auto}
+.eyebrow{font:700 12px 'JetBrains Mono';color:var(--acc);letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
+h2{font:800 clamp(28px,4vw,44px) Manrope;letter-spacing:-.02em;margin-bottom:12px}
+.sub{color:var(--mute);max-width:640px;margin-bottom:34px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--acc);box-shadow:0 10px 30px var(--glow)}
+.badge{display:flex;gap:14px;align-items:flex-start}
+.ico{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--acc),var(--acc2));color:var(--onacc)}
+.tag{font:700 10px 'JetBrains Mono';color:var(--acc);text-transform:uppercase;letter-spacing:.15em;display:block}
+h4{font:700 16px Manrope;margin:4px 0}
+.card p{color:var(--mute);font-size:13px} .card p.exp{color:#f59e0b;font-size:12px}
+.proj .big{font-size:34px;color:var(--acc2);margin-bottom:10px}
+.proj p{margin:6px 0 14px;font-size:14px}
+code{font:12px 'JetBrains Mono';background:var(--code);border:1px solid var(--line);padding:4px 10px;border-radius:6px;color:var(--acc)}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.hero h1{font:800 clamp(44px,7vw,92px) Manrope;line-height:.95;letter-spacing:-.04em;margin:14px 0 20px}
+.hero h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;color:transparent}
+.hero p{color:var(--mute);font-size:18px;max-width:520px;margin-bottom:26px}
+.term{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;font:13px 'JetBrains Mono';color:var(--mute)}
+.term .g{color:var(--acc)} .dots{display:flex;gap:6px;margin-bottom:14px} .dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.stats{display:flex;gap:30px;margin:0 0 30px;flex-wrap:wrap}
+.stats b{display:block;font:800 30px Manrope;color:var(--acc)} .stats span{font-size:12px;color:var(--mute)}
+.cta{text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:20px;margin:40px 6vw}
+footer{border-top:1px solid var(--line);padding:30px 6vw;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;color:var(--mute);font-size:13px}
+footer .l{display:flex;gap:18px;flex-wrap:wrap} footer a:hover{color:var(--acc)}
+@media(max-width:800px){.hero{grid-template-columns:1fr} nav .links{display:none}}
+.verify{display:inline-block;margin-top:12px;font:700 12px 'JetBrains Mono';color:var(--acc);border:1px solid var(--line);padding:6px 12px;border-radius:8px}.verify:hover{border-color:var(--acc);background:var(--glow)}.badge>div:last-child{flex:1}.modal{position:fixed;inset:0;background:var(--overlay);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.modal.open{display:flex}.mbox{background:var(--panel);border:1px solid var(--line);border-radius:16px;width:min(980px,100%);height:min(88vh,100%);display:flex;flex-direction:column;overflow:hidden}
+.mhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.mhead h5{font:700 15px Manrope}.mhead .acts{display:flex;gap:10px;align-items:center}.mhead a,.mhead button{font:700 12px 'JetBrains Mono';color:var(--acc);background:none;border:1px solid var(--line);padding:6px 12px;border-radius:8px;cursor:pointer}
+.mbody{flex:1;background:var(--code);display:grid;place-items:center;overflow:auto}.mbody iframe{width:100%;height:100%;border:0;background:#fff}.mbody img{max-width:100%;max-height:100%;object-fit:contain}
+.mmsg{padding:30px;text-align:center;color:var(--mute);max-width:520px}.mmsg code{display:inline-block;margin-top:8px}
+[data-theme=clean]{--bg:#f7f8fa;--panel:#ffffff;--line:#e3e7ee;--txt:#0f172a;--mute:#5b6678;--acc:#0b5fff;--acc2:#00a37a;--nav:#ffffffcc;--onacc:#ffffff;--code:#f1f4f9;--glow:#0b5fff1a;--overlay:#0f172a99;--bgfx:none}
+[data-theme=clean] .card{box-shadow:0 1px 3px #0f172a0f}
+[data-theme=exec]{--bg:#0b1220;--panel:#121a2e;--line:#243049;--txt:#eef2f8;--mute:#9aa7bd;--acc:#d4a84b;--acc2:#5b8def;--nav:#0b1220cc;--onacc:#1a1304;--code:#0d1526;--glow:#d4a84b1f;--overlay:#000b;--bgfx:radial-gradient(circle at 20% -10%,#1b2a4d 0,transparent 45%)}
+[data-theme=exec] h1,[data-theme=exec] h2,[data-theme=exec] h4{font-family:Georgia,'Times New Roman',serif;font-weight:700}
+.themes{display:flex;gap:6px;align-items:center;margin-right:14px}
+.themes button{font:700 11px 'JetBrains Mono';color:var(--mute);background:none;border:1px solid var(--line);padding:5px 10px;border-radius:999px;cursor:pointer}
+.themes button.on,.themes button:hover{color:var(--acc);border-color:var(--acc)}
+.navr{display:flex;align-items:center}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{font:600 12px Inter;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--txt)}
+.skillgrid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.skillgrid h4{margin-bottom:12px}
+.sumrow{display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:start}
+.facts p{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--txt)}.facts p span{color:var(--mute)}
+.job{display:grid;grid-template-columns:200px 1fr;gap:24px}.job .when{font:700 12px 'JetBrains Mono';color:var(--acc)}.job ul{margin:10px 0 0 18px;color:var(--mute);font-size:14px}.job li{margin:4px 0}
+.open{display:inline-flex;align-items:center;gap:8px;font:700 12px 'JetBrains Mono';color:var(--acc);border:1px solid var(--acc);padding:6px 12px;border-radius:999px;margin-bottom:18px}.open i{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.contactrow{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+@media(max-width:800px){.sumrow,.job{grid-template-columns:1fr}}
+@media print{nav,.themes,.modal,.verify{display:none!important}}
+
+.certgrid{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}
+@media(max-width:1100px){.certgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:780px){.certgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.certgrid{grid-template-columns:1fr}}
+.card.cert{display:flex;flex-direction:column;align-items:flex-start;padding:20px;border-top:3px solid var(--ci)}
+.cicon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--ci) 16%,transparent);color:var(--ci);margin-bottom:14px}
+.cicon .material-symbols-outlined{font-size:26px}
+.cissuer{font:700 10px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.card.cert h4{font-size:15px;line-height:1.3;margin:0 0 16px;flex:1}
+.cfoot{display:flex;justify-content:space-between;align-items:center;width:100%;gap:8px}
+.cfoot .verify{margin:0;padding:6px 12px}
+.cstat{font:700 10px 'JetBrains Mono';padding:3px 8px;border-radius:999px}
+.cstat.ok{background:color-mix(in srgb,var(--acc) 15%,transparent);color:var(--acc)}
+.cstat.exp{background:#f59e0b22;color:#f59e0b}
+
+.marquee{height:70px;overflow:hidden;display:flex;align-items:center;background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mq-track{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite;padding-left:14px}
+.marquee:hover .mq-track{animation-play-state:paused}
+.mq-item{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);white-space:nowrap;font:600 13px Inter;color:var(--txt);transition:.2s}
+.mq-item:hover{border-color:var(--ci)}
+.mq-item .material-symbols-outlined{font-size:20px;color:var(--ci)}
+.mq-item b{font-weight:600}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.mq-track{animation:none}.marquee{overflow-x:auto}}
+.card.cert .pd{color:var(--mute);font-size:13px;margin:-6px 0 14px;flex:1}.card.cert.pj h4{flex:0;margin-bottom:10px}.linkbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:26px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}.linkbar .lbl{font:700 11px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-right:6px}.linkbar a{display:inline-flex;align-items:center;gap:6px;font:600 13px Inter;color:var(--txt);border:1px solid var(--line);padding:7px 14px;border-radius:999px;transition:.2s}.linkbar a:hover{border-color:var(--acc);color:var(--acc)}.linkbar .material-symbols-outlined{font-size:18px}</style></head>
+<body>
+<nav><div class="logo">Suman<b>.</b>Dura</div>
+<div class="links"><a href="#summary">Profile</a><a href="#certs">Certifications</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+<div class="navr"><div class="themes" id="themes"><button data-t="noc">Dark NOC</button><button data-t="clean">Clean Light</button><button data-t="exec">Executive</button></div><a class="btn" href="mailto:duraazz14@gmail.com">Let's Talk</a></div></nav>
+
+<div class="marquee" aria-label="Certifications"><div class="mq-track"><a class="mq-item" href="#certs" style="--ci:#e0302b"><span class="material-symbols-outlined">memory</span><b>CompTIA A+ Certification Core 1 (220-1101)</b></a><a class="mq-item" href="#certs" style="--ci:#e0302b"><span class="material-symbols-outlined">memory</span><b>CompTIA A+ Core 2</b></a><a class="mq-item" href="#certs" style="--ci:#a435f0"><span class="material-symbols-outlined">account_tree</span><b>Active Directory &amp; Group Policy Lab</b></a><a class="mq-item" href="#certs" style="--ci:#e8590c"><span class="material-symbols-outlined">support_agent</span><b>Service Technician</b></a><a class="mq-item" href="#certs" style="--ci:#0078d4"><span class="material-symbols-outlined">shield</span><b>SC-200: Microsoft Security Operations Analyst</b></a><a class="mq-item" href="#certs" style="--ci:#1ba0d7"><span class="material-symbols-outlined">hub</span><b>CCNA: Enterprise Networking, Security, and Automation</b></a><a class="mq-item" href="#certs" style="--ci:#1ba0d7"><span class="material-symbols-outlined">hub</span><b>CCNA: Switching, Routing, and Wireless Essentials</b></a><a class="mq-item" href="#certs" style="--ci:#1ba0d7"><span class="material-symbols-outlined">hub</span><b>Introduction to Cybersecurity</b></a><a class="mq-item" href="#certs" style="--ci:#1ba0d7"><span class="material-symbols-outlined">hub</span><b>CCNA: Introduction to Networks</b></a><a class="mq-item" href="#certs" style="--ci:#6b7cff"><span class="material-symbols-outlined">cloud</span><b>VMware vSphere ESXi and vCenter Administration</b></a><a class="mq-item" href="#certs" style="--ci:#e87722"><span class="material-symbols-outlined">mail_lock</span><b>Barracuda Cloud Archiving Service - Foundation</b></a><a class="mq-item" href="#certs" style="--ci:#0a5cff"><span class="material-symbols-outlined">security</span><b>Sophos Firewall 19.5</b></a><a class="mq-item" href="#certs" style="--ci:#0a5cff"><span class="material-symbols-outlined">security</span><b>Sophos Central Endpoint and Server v3.0 - Engineer</b></a><a class="mq-item" href="#certs" style="--ci:#3fae49"><span class="material-symbols-outlined">verified_user</span><b>Certified Duo Help Desk Administrator</b></a><a class="mq-item" href="#certs" style="--ci:#3fae49"><span class="material-symbols-outlined">verified_user</span><b>Certified Level 1 Duo Administrator</b></a><a class="mq-item" href="#certs" style="--ci:#3fae49"><span class="material-symbols-outlined">verified_user</span><b>Level One Administrator</b></a><a class="mq-item" href="#certs" style="--ci:#e0302b"><span class="material-symbols-outlined">memory</span><b>CompTIA A+ Certification Core 1 (220-1101)</b></a><a class="mq-item" href="#certs" style="--ci:#e0302b"><span class="material-symbols-outlined">memory</span><b>CompTIA A+ Core 2</b></a><a class="mq-item" href="#certs" style="--ci:#a435f0"><span class="material-symbols-outlined">account_tree</span><b>Active Directory &amp; Group Policy Lab</b></a><a class="mq-item" href="#certs" style="--ci:#e8590c"><span class="material-symbols-outlined">support_agent</span><b>Service Technician</b></a><a class="mq-item" href="#certs" style="--ci:#0078d4"><span class="material-symbols-outlined">shield</span><b>SC-200: Microsoft Security Operations Analyst</b></a><a class="mq-item" href="#certs" style="--ci:#1ba0d7"><span class="material-symbols-outlined">hub</span><b>CCNA: Enterprise Networking, Security, and Automation</b></a><a class="mq-item" href="#certs" style="--ci:#1ba0d7"><span class="material-symbols-outlined">hub</span><b>CCNA: Switching, Routing, and Wireless Essentials</b></a><a class="mq-item" href="#certs" style="--ci:#1ba0d7"><span class="material-symbols-outlined">hub</span><b>Introduction to Cybersecurity</b></a><a class="mq-item" href="#certs" style="--ci:#1ba0d7"><span class="material-symbols-outlined">hub</span><b>CCNA: Introduction to Networks</b></a><a class="mq-item" href="#certs" style="--ci:#6b7cff"><span class="material-symbols-outlined">cloud</span><b>VMware vSphere ESXi and vCenter Administration</b></a><a class="mq-item" href="#certs" style="--ci:#e87722"><span class="material-symbols-outlined">mail_lock</span><b>Barracuda Cloud Archiving Service - Foundation</b></a><a class="mq-item" href="#certs" style="--ci:#0a5cff"><span class="material-symbols-outlined">security</span><b>Sophos Firewall 19.5</b></a><a class="mq-item" href="#certs" style="--ci:#0a5cff"><span class="material-symbols-outlined">security</span><b>Sophos Central Endpoint and Server v3.0 - Engineer</b></a><a class="mq-item" href="#certs" style="--ci:#3fae49"><span class="material-symbols-outlined">verified_user</span><b>Certified Duo Help Desk Administrator</b></a><a class="mq-item" href="#certs" style="--ci:#3fae49"><span class="material-symbols-outlined">verified_user</span><b>Certified Level 1 Duo Administrator</b></a><a class="mq-item" href="#certs" style="--ci:#3fae49"><span class="material-symbols-outlined">verified_user</span><b>Level One Administrator</b></a></div></div>
+<div class="marquee" aria-label="Projects"><div class="mq-track" style="animation-direction:reverse;animation-duration:45s"><a class="mq-item" href="#projects" style="--ci:#2dff9a"><span class="material-symbols-outlined">monitoring</span><b>Nagios Core Monitoring Setup</b></a><a class="mq-item" href="#projects" style="--ci:#3b82f6"><span class="material-symbols-outlined">terminal</span><b>Server Optimization</b></a><a class="mq-item" href="#projects" style="--ci:#a435f0"><span class="material-symbols-outlined">settings_remote</span><b>Remote Access Solutions</b></a><a class="mq-item" href="#projects" style="--ci:#f59e0b"><span class="material-symbols-outlined">bolt</span><b>Power & PDU Management</b></a><a class="mq-item" href="https://proxmox.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#e0302b"><span class="material-symbols-outlined">dns</span><b>Proxmox HomeLab</b></a><a class="mq-item" href="https://ai.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#a435f0"><span class="material-symbols-outlined">smart_toy</span><b>Self-hosted AI</b></a><a class="mq-item" href="https://media.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#e0302b"><span class="material-symbols-outlined">movie</span><b>Media Server</b></a><a class="mq-item" href="https://n8n.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#f59e0b"><span class="material-symbols-outlined">account_tree</span><b>n8n Workflow Automation</b></a><a class="mq-item" href="https://npm.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#1ba0d7"><span class="material-symbols-outlined">lan</span><b>NGINX Proxy Manager</b></a><a class="mq-item" href="#projects" style="--ci:#2dff9a"><span class="material-symbols-outlined">monitoring</span><b>Nagios Core Monitoring Setup</b></a><a class="mq-item" href="#projects" style="--ci:#3b82f6"><span class="material-symbols-outlined">terminal</span><b>Server Optimization</b></a><a class="mq-item" href="#projects" style="--ci:#a435f0"><span class="material-symbols-outlined">settings_remote</span><b>Remote Access Solutions</b></a><a class="mq-item" href="#projects" style="--ci:#f59e0b"><span class="material-symbols-outlined">bolt</span><b>Power & PDU Management</b></a><a class="mq-item" href="https://proxmox.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#e0302b"><span class="material-symbols-outlined">dns</span><b>Proxmox HomeLab</b></a><a class="mq-item" href="https://ai.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#a435f0"><span class="material-symbols-outlined">smart_toy</span><b>Self-hosted AI</b></a><a class="mq-item" href="https://media.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#e0302b"><span class="material-symbols-outlined">movie</span><b>Media Server</b></a><a class="mq-item" href="https://n8n.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#f59e0b"><span class="material-symbols-outlined">account_tree</span><b>n8n Workflow Automation</b></a><a class="mq-item" href="https://npm.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#1ba0d7"><span class="material-symbols-outlined">lan</span><b>NGINX Proxy Manager</b></a><a class="mq-item" href="#projects" style="--ci:#2dff9a"><span class="material-symbols-outlined">monitoring</span><b>Nagios Core Monitoring Setup</b></a><a class="mq-item" href="#projects" style="--ci:#3b82f6"><span class="material-symbols-outlined">terminal</span><b>Server Optimization</b></a><a class="mq-item" href="#projects" style="--ci:#a435f0"><span class="material-symbols-outlined">settings_remote</span><b>Remote Access Solutions</b></a><a class="mq-item" href="#projects" style="--ci:#f59e0b"><span class="material-symbols-outlined">bolt</span><b>Power & PDU Management</b></a><a class="mq-item" href="https://proxmox.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#e0302b"><span class="material-symbols-outlined">dns</span><b>Proxmox HomeLab</b></a><a class="mq-item" href="https://ai.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#a435f0"><span class="material-symbols-outlined">smart_toy</span><b>Self-hosted AI</b></a><a class="mq-item" href="https://media.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#e0302b"><span class="material-symbols-outlined">movie</span><b>Media Server</b></a><a class="mq-item" href="https://n8n.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#f59e0b"><span class="material-symbols-outlined">account_tree</span><b>n8n Workflow Automation</b></a><a class="mq-item" href="https://npm.sumandura.com.np/" target="_blank" rel="noopener" style="--ci:#1ba0d7"><span class="material-symbols-outlined">lan</span><b>NGINX Proxy Manager</b></a></div></div>
+<section id="summary">
+<div class="eyebrow">// Profile</div><h2>Professional Summary</h2>
+<div class="sumrow"><div><p class="sub" style="max-width:none">Data center technician, NOC infrastructure and systems administration professional with 10+ years in IT. On the hardware side, I handle server builds and deployment (HPE, Dell, Tyan, SuperMicro), rack and stack, copper and fiber cabling, PDUs and APC UPS, and BMC/iLO/IPMI and BIOS firmware. On the systems side, I administer Windows Server and Microsoft environments, including Active Directory and Group Policy, user and permission management and Microsoft patching, and I install and support VMware ESXi and Linux (Debian, Ubuntu). I monitor infrastructure with Nagios XI, SolarWinds and PRTG over SNMP and Redfish, and I use Nessus for vulnerability assessment.</p>
+<a class="btn" href="mailto:duraazz14@gmail.com">Contact me</a> <a class="btn ghost" href="https://www.linkedin.com/in/duraaz14" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="card facts"><p><span>Location</span>Buffalo, New York, USA</p><p><span>Experience</span>10+ years in IT</p><p><span>Certifications</span>16</p><p><span>Email</span>duraazz14@gmail.com</p></div></div></section>
+<section id="certs">
+<div class="eyebrow">// 01 Certifications &amp; Badges</div><h2>Certifications</h2>
+<p class="sub">Networking, hardware, virtualization, security and identity credentials. Click Verify to open each credential. Also on <a style="color:var(--acc)" href="https://www.linkedin.com/in/duraaz14">LinkedIn</a>.</p>
+<div class="certgrid">
+<div class="card cert" data-key="cert13" style="--ci:#e0302b"><div class="cicon"><span class="material-symbols-outlined">memory</span></div><div class="cissuer">CompTIA</div><h4>CompTIA A+ Certification Core 1 (220-1101)</h4><div class="cfoot"><span class="cstat ok">Active</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert14" style="--ci:#e0302b"><div class="cicon"><span class="material-symbols-outlined">memory</span></div><div class="cissuer">CompTIA</div><h4>CompTIA A+ Core 2</h4><div class="cfoot"><span class="cstat ok">Active</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert15" style="--ci:#a435f0"><div class="cicon"><span class="material-symbols-outlined">account_tree</span></div><div class="cissuer">Udemy</div><h4>Active Directory &amp; Group Policy Lab</h4><div class="cfoot"><span class="cstat ok">Active</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert16" style="--ci:#e8590c"><div class="cicon"><span class="material-symbols-outlined">support_agent</span></div><div class="cissuer">ConnectWise</div><h4>Service Technician</h4><div class="cfoot"><span class="cstat ok">Active</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert12" style="--ci:#0078d4"><div class="cicon"><span class="material-symbols-outlined">shield</span></div><div class="cissuer">Microsoft</div><h4>SC-200: Microsoft Security Operations Analyst</h4><div class="cfoot"><span class="cstat ok">Active</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert1" style="--ci:#1ba0d7"><div class="cicon"><span class="material-symbols-outlined">hub</span></div><div class="cissuer">Cisco</div><h4>CCNA: Enterprise Networking, Security, and Automation</h4><div class="cfoot"><span class="cstat ok">Active</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert2" style="--ci:#1ba0d7"><div class="cicon"><span class="material-symbols-outlined">hub</span></div><div class="cissuer">Cisco</div><h4>CCNA: Switching, Routing, and Wireless Essentials</h4><div class="cfoot"><span class="cstat ok">Active</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert3" style="--ci:#1ba0d7"><div class="cicon"><span class="material-symbols-outlined">hub</span></div><div class="cissuer">Cisco</div><h4>Introduction to Cybersecurity</h4><div class="cfoot"><span class="cstat ok">Active</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert4" style="--ci:#1ba0d7"><div class="cicon"><span class="material-symbols-outlined">hub</span></div><div class="cissuer">Cisco</div><h4>CCNA: Introduction to Networks</h4><div class="cfoot"><span class="cstat ok">Active</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert5" style="--ci:#6b7cff"><div class="cicon"><span class="material-symbols-outlined">cloud</span></div><div class="cissuer">Udemy · VMware</div><h4>VMware vSphere ESXi and vCenter Administration</h4><div class="cfoot"><span class="cstat ok">Active</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert6" style="--ci:#e87722"><div class="cicon"><span class="material-symbols-outlined">mail_lock</span></div><div class="cissuer">Barracuda</div><h4>Barracuda Cloud Archiving Service - Foundation</h4><div class="cfoot"><span class="cstat exp">Expired Mar 2025</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert7" style="--ci:#0a5cff"><div class="cicon"><span class="material-symbols-outlined">security</span></div><div class="cissuer">Sophos</div><h4>Sophos Firewall 19.5</h4><div class="cfoot"><span class="cstat exp">Expired Dec 2024</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert8" style="--ci:#0a5cff"><div class="cicon"><span class="material-symbols-outlined">security</span></div><div class="cissuer">Sophos</div><h4>Sophos Central Endpoint and Server v3.0 - Engineer</h4><div class="cfoot"><span class="cstat exp">Expired Apr 2023</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert9" style="--ci:#3fae49"><div class="cicon"><span class="material-symbols-outlined">verified_user</span></div><div class="cissuer">Duo Security</div><h4>Certified Duo Help Desk Administrator</h4><div class="cfoot"><span class="cstat exp">Expired Sep 2024</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert10" style="--ci:#3fae49"><div class="cicon"><span class="material-symbols-outlined">verified_user</span></div><div class="cissuer">Duo Security</div><h4>Certified Level 1 Duo Administrator</h4><div class="cfoot"><span class="cstat exp">Expired Sep 2024</span><a class="verify" href="#">Verify ↗</a></div></div>
+<div class="card cert" data-key="cert11" style="--ci:#3fae49"><div class="cicon"><span class="material-symbols-outlined">verified_user</span></div><div class="cissuer">Duo Security</div><h4>Level One Administrator</h4><div class="cfoot"><span class="cstat exp">Expired Sep 2024</span><a class="verify" href="#">Verify ↗</a></div></div>
+</div></section>
+
+<section id="projects">
+<div class="eyebrow">// 02 Projects</div><h2>Selected Projects</h2>
+<p class="sub">Hands-on work in data center hardware, networking, system administration and infrastructure monitoring.</p>
+<div class="certgrid">
+<div class="card cert pj" data-key="proj1" style="--ci:#2dff9a"><div class="cicon"><span class="material-symbols-outlined">monitoring</span></div><div class="cissuer">Monitoring / Infrastructure</div><h4>Nagios Core Monitoring Setup</h4><p class="pd">Monitoring dashboards for server health, network traffic, and hardware status.</p><div class="chips" style="margin-bottom:14px"><span class="chip">Nagios</span><span class="chip">Linux</span><span class="chip">SNMP</span></div><div class="cfoot"><span class="cstat ok">Project</span><a class="verify" target="_blank" rel="noopener" style="display:none" href="#">View ↗</a></div></div>
+<div class="card cert pj" data-key="proj2" style="--ci:#3b82f6"><div class="cicon"><span class="material-symbols-outlined">terminal</span></div><div class="cissuer">System Admin</div><h4>Server Optimization</h4><p class="pd">Cleared logs, managed swap, and optimized disk space on Ubuntu/Debian servers.</p><div class="chips" style="margin-bottom:14px"><span class="chip">Ubuntu</span><span class="chip">Debian</span><span class="chip">Bash</span></div><div class="cfoot"><span class="cstat ok">Project</span><a class="verify" target="_blank" rel="noopener" style="display:none" href="#">View ↗</a></div></div>
+<div class="card cert pj" data-key="proj3" style="--ci:#a435f0"><div class="cicon"><span class="material-symbols-outlined">settings_remote</span></div><div class="cissuer">Remote Tech</div><h4>Remote Access Solutions</h4><p class="pd">Deployed and configured RustDesk and ScreenConnect for global support.</p><div class="chips" style="margin-bottom:14px"><span class="chip">RustDesk</span><span class="chip">ScreenConnect</span></div><div class="cfoot"><span class="cstat ok">Project</span><a class="verify" target="_blank" rel="noopener" style="display:none" href="#">View ↗</a></div></div>
+<div class="card cert pj" data-key="proj4" style="--ci:#f59e0b"><div class="cicon"><span class="material-symbols-outlined">bolt</span></div><div class="cissuer">Datacenter Ops</div><h4>Power & PDU Management</h4><p class="pd">Monitored and maintained APC PDUs and HP iLO for power usage and out-of-band management.</p><div class="chips" style="margin-bottom:14px"><span class="chip">APC PDU</span><span class="chip">HP iLO</span></div><div class="cfoot"><span class="cstat ok">Project</span><a class="verify" target="_blank" rel="noopener" style="display:none" href="#">View ↗</a></div></div>
+<div class="card cert pj" data-key="proj5" style="--ci:#e0302b"><div class="cicon"><span class="material-symbols-outlined">dns</span></div><div class="cissuer">Homelab</div><h4>Proxmox HomeLab</h4><p class="pd">Self-hosted lab running virtualization, AI, media, automation (n8n) and NGINX proxy services.</p><div class="chips" style="margin-bottom:14px"><span class="chip">Proxmox</span><span class="chip">n8n</span><span class="chip">NGINX</span></div><div class="cfoot"><span class="cstat ok">Project</span><a class="verify" target="_blank" rel="noopener" style="display:none" href="#">View ↗</a></div></div>
+<div class="card cert pj" data-key="proj6" style="--ci:#a435f0"><div class="cicon"><span class="material-symbols-outlined">smart_toy</span></div><div class="cissuer">Homelab · AI</div><h4>Self-hosted AI</h4><p class="pd">Self-hosted AI services running on my homelab for experimenting with local models and tools.</p><div class="chips" style="margin-bottom:14px"><span class="chip">Self-hosted</span><span class="chip">LLM</span></div><div class="cfoot"><span class="cstat ok">Project</span><a class="verify" target="_blank" rel="noopener" style="display:none" href="#">View ↗</a></div></div>
+<div class="card cert pj" data-key="proj7" style="--ci:#e0302b"><div class="cicon"><span class="material-symbols-outlined">movie</span></div><div class="cissuer">Homelab · Media</div><h4>Media Server</h4><p class="pd">Self-hosted media server for streaming and managing my personal library.</p><div class="chips" style="margin-bottom:14px"><span class="chip">Self-hosted</span><span class="chip">Media</span></div><div class="cfoot"><span class="cstat ok">Project</span><a class="verify" target="_blank" rel="noopener" style="display:none" href="#">View ↗</a></div></div>
+<div class="card cert pj" data-key="proj8" style="--ci:#f59e0b"><div class="cicon"><span class="material-symbols-outlined">account_tree</span></div><div class="cissuer">Homelab · Automation</div><h4>n8n Workflow Automation</h4><p class="pd">Workflow automation with n8n to connect services and automate repetitive IT tasks.</p><div class="chips" style="margin-bottom:14px"><span class="chip">n8n</span><span class="chip">Automation</span></div><div class="cfoot"><span class="cstat ok">Project</span><a class="verify" target="_blank" rel="noopener" style="display:none" href="#">View ↗</a></div></div>
+<div class="card cert pj" data-key="proj9" style="--ci:#1ba0d7"><div class="cicon"><span class="material-symbols-outlined">lan</span></div><div class="cissuer">Homelab · Networking</div><h4>NGINX Proxy Manager</h4><p class="pd">Reverse proxy for homelab services with hostname routing and SSL certificates.</p><div class="chips" style="margin-bottom:14px"><span class="chip">NGINX</span><span class="chip">Reverse Proxy</span><span class="chip">SSL</span></div><div class="cfoot"><span class="cstat ok">Project</span><a class="verify" target="_blank" rel="noopener" style="display:none" href="#">View ↗</a></div></div>
+</div>
+<div class="linkbar"><span class="lbl">Links &amp; Live Services</span><a href="https://www.linkedin.com/in/duraaz14" target="_blank" rel="noopener"><span class="material-symbols-outlined">work</span>LinkedIn ↗</a><a href="https://www.instagram.com/duraaz14" target="_blank" rel="noopener"><span class="material-symbols-outlined">photo_camera</span>Instagram ↗</a><a href="https://proxmox.sumandura.com.np/" target="_blank" rel="noopener"><span class="material-symbols-outlined">dns</span>HomeLab Proxmox ↗</a><a href="https://ai.sumandura.com.np/" target="_blank" rel="noopener"><span class="material-symbols-outlined">smart_toy</span>AI ↗</a><a href="https://media.sumandura.com.np/" target="_blank" rel="noopener"><span class="material-symbols-outlined">movie</span>Media ↗</a><a href="https://n8n.sumandura.com.np/" target="_blank" rel="noopener"><span class="material-symbols-outlined">account_tree</span>n8n ↗</a><a href="https://npm.sumandura.com.np/" target="_blank" rel="noopener"><span class="material-symbols-outlined">lan</span>NGINX ↗</a></div>
+</section>
+
+<section id="skills">
+<div class="eyebrow">// Skills</div><h2>Technical Skills</h2>
+<div class="skillgrid"><div class="card"><h4>Data Center Operations</h4><div class="chips"><span class="chip">Server &amp; rack hardware</span><span class="chip">Hardware swaps &amp; RMA</span><span class="chip">Asset tracking &amp; verification</span><span class="chip">APC PDUs</span><span class="chip">HP iLO</span><span class="chip">Hot-swap components</span></div></div><div class="card"><h4>Hardware</h4><div class="chips"><span class="chip">CompTIA A+</span><span class="chip">Server components</span><span class="chip">Troubleshooting &amp; diagnostics</span><span class="chip">Firmware &amp; BIOS</span><span class="chip">Power &amp; cooling basics</span></div></div><div class="card"><h4>Networking</h4><div class="chips"><span class="chip">Cisco CCNA</span><span class="chip">Switching &amp; Routing</span><span class="chip">Fiber optic cleaning &amp; tracing</span><span class="chip">Structured cabling</span><span class="chip">TCP/IP &amp; VLANs</span><span class="chip">Network monitoring</span></div></div><div class="card"><h4>System Administration</h4><div class="chips"><span class="chip">Linux (Ubuntu/Debian)</span><span class="chip">VMware vSphere / ESXi</span><span class="chip">Proxmox</span><span class="chip">Active Directory</span><span class="chip">Group Policy (GPO)</span><span class="chip">Microsoft Patching</span><span class="chip">Windows Server</span><span class="chip">User &amp; Permission Management</span></div></div><div class="card"><h4>Monitoring &amp; Tools</h4><div class="chips"><span class="chip">Nagios Core</span><span class="chip">Ticketing / Jira</span><span class="chip">Incident response</span><span class="chip">Runbooks &amp; documentation</span></div></div><div class="card"><h4>Security &amp; Remote Support</h4><div class="chips"><span class="chip">Microsoft SC-200</span><span class="chip">Sophos Firewall</span><span class="chip">Duo MFA</span><span class="chip">RustDesk</span><span class="chip">ScreenConnect</span></div></div></div></section>
+<section id="experience">
+<div class="eyebrow">// Experience</div><h2>Experience</h2>
+<div class="card job"><div><div class="when">Current</div><p>Buffalo, NY</p></div>
+<div><h4>Data Center Technician</h4>
+<ul><li>Perform hardware swaps and part replacements in production racks, and document old/new serial numbers and locations for each job.</li><li>Verify asset locations and serials against inventory (DCIM) and update tickets with clear, accurate notes.</li><li>Clean, inspect, trace and reseat fiber and cabling to resolve low-light and link alerts.</li><li>Maintain APC PDUs and HP iLO for power and out-of-band management.</li><li>Escalate blocked work with test results (fiber tests, spare checks) so engineers can act fast.</li></ul></div></div>
+<div class="card job" style="margin-top:18px"><div><div class="when">Also</div><p>Systems &amp; lab</p></div>
+<div><h4>Systems Administration</h4>
+<ul><li>Optimize Ubuntu/Debian servers: log cleanup, swap and disk space management.</li><li>Run a Proxmox homelab with virtualization, NGINX reverse proxy and n8n automation.</li><li>Deploy RustDesk and ScreenConnect for remote support.</li></ul></div></div>
+</section>
+<section id="about" class="hero">
+<div><div class="open"><i></i>Open to new opportunities</div><div class="eyebrow">Data Center Technician · Systems Admin · Networking</div>
+<h1>Suman <span>Dura</span></h1>
+<p>Data center technician and systems administrator focused on server hardware, structured cabling and fiber, networking and virtualization. I keep infrastructure installed, healthy and online.</p>
+<div class="stats"><div><b>16</b><span>Certifications</span></div><div><b>5</b><span>Projects</span></div><div><b>DC</b><span>Hardware &amp; Networking</span></div></div>
+<a class="btn" href="#certs">See Certifications</a> <a class="btn ghost" href="#projects">View Projects</a></div>
+<div class="term"><div class="dots"><i></i><i></i><i></i></div>
+<div><span class="g">suman@noc</span>:~$ whoami</div><div>Data Center Technician · Buffalo, NY</div><br/>
+<div><span class="g">suman@noc</span>:~$ skills --list</div><div>Hardware · Fiber · Cisco · Linux · VMware · AD</div><br/>
+<div><span class="g">suman@noc</span>:~$ status</div><div>● racks online</div></div>
+</section>
+
+<div class="cta" id="contact"><section>
+<h2>Let's build something <span style="color:var(--acc)">unforgettable.</span></h2>
+<p class="sub" style="margin:0 auto 24px">Open to Data Center Technician, Systems Administrator and Network/Hardware roles. Let’s talk.</p>
+<a class="btn" href="mailto:duraazz14@gmail.com">duraazz14@gmail.com</a></section></div>
+
+<footer><div>© 2026 Suman Dura. Built for Precision and Impact.</div>
+<div class="l"><a href="https://www.linkedin.com/in/duraaz14">LinkedIn</a><a href="https://www.instagram.com/duraaz14">Instagram</a><a href="https://proxmox.sumandura.com.np/">HomeLab Proxmox</a><a href="https://ai.sumandura.com.np/">AI</a><a href="https://media.sumandura.com.np/">Media</a><a href="https://n8n.sumandura.com.np/">n8n</a><a href="https://npm.sumandura.com.np/">NGINX</a></div></footer>
+<div class="modal" id="modal"><div class="mbox"><div class="mhead"><h5 id="mtitle"></h5><div class="acts"><a id="mopen" target="_blank" rel="noopener">Open in new tab ↗</a><button id="mclose">Close ✕</button></div></div><div class="mbody" id="mbody"></div></div></div>
+<script>
+// Put each certificate file in a "certs" folder next to this HTML and list it below.
+// Use a PDF/PNG/JPG file, or a full URL (Credly share link, Duo/Cisco credential page, etc.).
+// Note: some sites (LinkedIn, Credly) block embedding; those open in a new tab automatically.
+const CERTS = {
+  cert1:"certs/ccna-ensa.pdf",
+  cert2:"https://www.credly.com/badges/4c3bb587-ab90-47ac-9851-c81cc14bfd27",
+  cert3:"https://www.credly.com/badges/16477fa0-d81d-4ea6-8dc5-2b9fdc9db8e1",
+  cert4:"https://www.credly.com/badges/1efaf4d5-fa0c-4bda-bd79-1d90f10bf6a4",
+  cert5:"https://www.udemy.com/certificate/UC-ab677da3-70c0-4d85-8f0a-84c348f36378/",
+  cert6:"certs/barracuda-cloud-archiving.pdf",
+  cert7:"https://sophos.netexam.com/certs/11017/947B6C9026AB4843A1DB8C3C87D1A680150493.pdf",
+  cert8:"https://sophos.netexam.com/certs/11017/947B6C9026AB4843A1DB8C3C87D1A680129254.pdf",
+  cert9:"https://verify.skilljar.com/c/5kpnmkp3edbz",
+  cert10:"https://verify.skilljar.com/c/z6733yq7ve48",
+  cert11:"https://verify.skilljar.com/c/y7vife9tzy8v",
+  cert12:"https://www.udemy.com/certificate/UC-b31e2374-d065-4866-9cd9-d63cd44abf62/",
+  cert13:"https://www.udemy.com/certificate/UC-f8d31c5c-f933-4530-b32c-21757fe026f4/",cert14:"https://udemy-certificate.s3.amazonaws.com/pdf/UC-d0f7a7d5-3480-4b25-a80b-198396c3e73e.pdf",cert15:"https://www.udemy.com/certificate/UC-dd767759-16a9-4ec4-bdb0-f76ea72fee85/",cert16:"https://university.connectwise.com/University/Training/Certificate/CertificateMajor.aspx?CredentialId=415363"
+};
+const PROJECTS = {proj6:"https://ai.sumandura.com.np/",proj7:"https://media.sumandura.com.np/",proj8:"https://n8n.sumandura.com.np/",proj9:"https://npm.sumandura.com.np/", proj5:"https://proxmox.sumandura.com.np/" };
+const $=id=>document.getElementById(id), modal=$('modal');
+function show(title,src){
+  $('mtitle').textContent=title; $('mopen').href=src; $('mbody').innerHTML='';
+  const ext=src.split('?')[0].split('.').pop().toLowerCase();
+  const external=/^https?:/.test(src);
+  if(['png','jpg','jpeg','webp','gif'].includes(ext)){
+    const i=new Image(); i.src=src; i.alt=title;
+    i.onerror=()=>miss(src); $('mbody').appendChild(i);
+  } else if(!external){
+    fetch(src,{method:'HEAD'}).then(r=>{ if(!r.ok) throw 0;
+      $('mbody').innerHTML='<iframe src="'+src+'" title="'+title+'"></iframe>';
+    }).catch(()=>miss(src));
+  } else { window.open(src,'_blank','noopener'); return; }
+  modal.classList.add('open');
+}
+function miss(src){ $('mbody').innerHTML='<div class="mmsg">Certificate file not found yet.<br/>Add it to this path:<br/><code>'+src+'</code></div>'; modal.classList.add('open'); }
+document.querySelectorAll('[data-key]').forEach(c=>{
+  const k=c.dataset.key, a=c.querySelector('.verify'), t=c.querySelector('h4').textContent;
+  if(k.startsWith('cert')){ a.addEventListener('click',e=>{e.preventDefault();show(t,CERTS[k]);}); }
+  else if(PROJECTS[k]){ a.href=PROJECTS[k]; a.style.display='inline-block'; }
+});
+$('mclose').onclick=()=>modal.classList.remove('open');
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open');});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('open');});
+</script><script>
+(function(){var b=document.querySelectorAll('#themes button'),r=document.documentElement;
+function set(t){r.setAttribute('data-theme',t);try{localStorage.setItem('theme',t)}catch(e){}b.forEach(x=>x.classList.toggle('on',x.dataset.t===t))}
+b.forEach(x=>x.onclick=()=>set(x.dataset.t));var s='clean';try{s=localStorage.getItem('theme')||'clean'}catch(e){}set(s)})();
+</script></body></html>
